@@ -11,8 +11,7 @@
 **Publish to npm repository**
 
 * checkout `publish` branch
-* merge `master` branch into `publish`(solve conflicts if there are)
-* keep branch clean
+* merge `master` branch into `publish`(solve conflicts if there are, keep branch clean)
 * run `npm run publish:<major|minor|patch>` to publish package to npm repository
 
 **Publish github pages**
