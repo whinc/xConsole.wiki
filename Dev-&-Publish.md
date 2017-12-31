@@ -8,11 +8,13 @@
 
 `dev-xx` is feature branchs
 
-**Publish workflow**
+**Publish to npm repository**
 
 * checkout `publish` branch
 * merge `master` branch into `publish`(solve conflicts if there are)
 * keep branch clean
 * run `npm run publish:<major|minor|patch>` to publish package to npm repository
-* update xconsole url in `public/index.html` to newest version that is published just
-* run `npm run deploy` to publish demo page to github pages
+
+**Publish github pages**
+* checkout `master` branch
+* run `npm run deploy` to publish demo pages under `build` directory to github pages
