@@ -1,4 +1,4 @@
-**Branch**
+**Introduction to Branchs**
 
 `master` branch holds stable codebase and deploy github pages to `gh-page` branch
 
