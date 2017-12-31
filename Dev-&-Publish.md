@@ -4,7 +4,7 @@
 
 `publish` branch is used to publish package to npm
 
-`gh-page` branch holds github pages
+`gh-page` branch holds github pages(Only updated by `gh-pages` command)
 
 `dev-xx` is feature branchs
 
